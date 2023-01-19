@@ -13,3 +13,12 @@
 | `job.migration.read`      | Read migration jobs             |
 | `job.import.write`        | Create/update job for import    |
 | `job.import.read`         | Read import jobs                |
+
+### trimigi-project-management
+
+| Permission name           | Description                     |
+| :---                      | :---                            |
+| `project.project.write`   | Create/update project           |
+| `project.project.read`    | Read project                    |
+| `project.project.delete`  | Delete project                  |
+| `project.user.assign`     | Assign users to project         |
