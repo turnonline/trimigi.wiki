@@ -50,3 +50,21 @@
 | `iam.permissions.write`             | Create/update permissions for user |
 | `iam.permissions.read`              | Read user permissions              |
 | `iam.permissions.delete`            | Delete user permissions            |
+
+### trimigi-schedule
+
+| Permission name                     | Description                        |
+| :---                                | :---                               |
+| `schedule.job.write`                | Create/update scheduled job        |
+| `schedule.job.read`                 | Read scheduled job                 |
+| `schedule.job.delete`               | Delete scheduled job               |
+| `schedule.job.run`                  | Manual execution of scheduled job  |
+
+### trimigi-flow
+
+| Permission name                     | Description                  |
+| :---                                | :---                         |
+| `flow.workload.write`                | Create/update flow workload |
+| `flow.workload.read`                 | Read flow workload          |
+| `flow.workload.delete`               | Delete                      |
+| `flow.workload.run`                  | Run flow workload           |
