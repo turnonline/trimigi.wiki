@@ -45,11 +45,11 @@
 
 ### trimigi-iam
 
-| Permission name                     | Description                        |
-| :---                                | :---                               |
-| `iam.permissions.write`             | Create/update permissions for user |
-| `iam.permissions.read`              | Read user permissions              |
-| `iam.permissions.delete`            | Delete user permissions            |
+| Permission name                    | Description                        |
+| :---                               | :---                               |
+| `iam.permission.write`             | Create/update permissions for user |
+| `iam.permission.read`              | Read user permissions              |
+| `iam.permission.delete`            | Delete user permissions            |
 
 ### trimigi-schedule
 
