@@ -1,3 +1,10 @@
+### Global permissions
+| Permission name           | Description                       |
+| :---                      | :---                              |
+| `global.owner`            | Unlimited access to all resources |
+| `global.viewer`           | Read only access to all resources |
+
+
 ### trimigi-agent
 
 | Permission name           | Description          |
@@ -31,8 +38,15 @@
 | `batchManagement.migration.read`    | Read migration batch            |
 | `batchManagement.migration.delete`  | Delete migration batch          |
 | `batchManagement.migration.run`     | Run migration batch             |
-| `batchManagement.import.write`      | Create/update import batch   |
-| `batchManagement.import.read`       | Read import batch            |
-| `batchManagement.import.delete`     | Delete import batch          |
-| `batchManagement.import.run`        | Run import batch             |
+| `batchManagement.import.write`      | Create/update import batch      |
+| `batchManagement.import.read`       | Read import batch               |
+| `batchManagement.import.delete`     | Delete import batch             |
+| `batchManagement.import.run`        | Run import batch                |
 
+### trimigi-iam
+
+| Permission name                     | Description                        |
+| :---                                | :---                               |
+| `iam.permissions.write`             | Create/update permissions for user |
+| `iam.permissions.read`              | Read user permissions              |
+| `iam.permissions.delete`            | Delete user permissions            |
