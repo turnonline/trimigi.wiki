@@ -66,5 +66,5 @@
 | :---                                | :---                         |
 | `flow.workload.write`                | Create/update flow workload |
 | `flow.workload.read`                 | Read flow workload          |
-| `flow.workload.delete`               | Delete                      |
+| `flow.workload.delete`               | Delete flow workload        |
 | `flow.workload.run`                  | Run flow workload           |
