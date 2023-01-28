@@ -25,23 +25,23 @@
 
 | Permission name                     | Description                     |
 | :---                                | :---                            |
-| `projectManagement.project.write`   | Update project                  |
-| `projectManagement.project.read`    | Read project                    |
-| `projectManagement.project.delete`  | Delete project                  |
-| `projectManagement.user.assign`     | Assign users to project         |
+| `project.write`                     | Update project                  |
+| `project.project.read`              | Read project                    |
+| `project.project.delete`            | Delete project                  |
+| `project.user.assign`               | Assign users to project         |
 
 ### trimigi-batch-management
 
-| Permission name                     | Description                     |
-| :---                                | :---                            |
-| `batchManagement.migration.write`   | Create/update migration batch   |
-| `batchManagement.migration.read`    | Read migration batch            |
-| `batchManagement.migration.delete`  | Delete migration batch          |
-| `batchManagement.migration.run`     | Run migration batch             |
-| `batchManagement.import.write`      | Create/update import batch      |
-| `batchManagement.import.read`       | Read import batch               |
-| `batchManagement.import.delete`     | Delete import batch             |
-| `batchManagement.import.run`        | Run import batch                |
+| Permission name           | Description                     |
+| :---                      | :---                            |
+| `batch.migration.write`   | Create/update migration batch   |
+| `batch.migration.read`    | Read migration batch            |
+| `batch.migration.delete`  | Delete migration batch          |
+| `batch.migration.run`     | Run migration batch             |
+| `batch.import.write`      | Create/update import batch      |
+| `batch.import.read`       | Read import batch               |
+| `batch.import.delete`     | Delete import batch             |
+| `batch.import.run`        | Run import batch                |
 
 ### trimigi-schedule
 
