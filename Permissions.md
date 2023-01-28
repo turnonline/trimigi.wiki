@@ -21,11 +21,11 @@
 | `job.import.write`        | Create/update job for import    |
 | `job.import.read`         | Read import jobs                |
 
-### trimigi-project-management
+### trimigi-project
 
 | Permission name                     | Description                     |
 | :---                                | :---                            |
-| `projectManagement.project.write`   | Create/update project           |
+| `projectManagement.project.write`   | Update project                  |
 | `projectManagement.project.read`    | Read project                    |
 | `projectManagement.project.delete`  | Delete project                  |
 | `projectManagement.user.assign`     | Assign users to project         |
@@ -42,14 +42,6 @@
 | `batchManagement.import.read`       | Read import batch               |
 | `batchManagement.import.delete`     | Delete import batch             |
 | `batchManagement.import.run`        | Run import batch                |
-
-### trimigi-iam
-
-| Permission name                    | Description                        |
-| :---                               | :---                               |
-| `iam.permission.write`             | Create/update permissions for user |
-| `iam.permission.read`              | Read user permissions              |
-| `iam.permission.delete`            | Delete user permissions            |
 
 ### trimigi-schedule
 
